@@ -1,0 +1,34 @@
+img {
+  border-radius: 8px;
+}
+
+iframe {
+  border-radius: 8px;
+}
+
+/* =========================================================
+   ГЛОБАЛЬНЫЙ БРЕНДОВЫЙ ЦВЕТ (Игнорируем настройки темной темы)
+   ========================================================= */
+
+/* Для светлой темы */
+:root {
+  --vp-c-brand-1: #4665ce !important; /* На 10% светлее */
+  --vp-c-brand-2: #3a56b5 !important; /* Цвет при наведении (hover) */
+  --vp-c-brand-3: #2e469c !important; /* Цвет при клике (active) */
+  
+  /* Цвета главных кнопок (на главной странице) */
+  --vp-button-brand-bg: #4665ce !important;
+  --vp-button-brand-hover-bg: #3a56b5 !important;
+  --vp-button-brand-active-bg: #2e469c !important;
+}
+
+/* Для темной темы (Оставляем те же сочные цвета, чтобы не выцветали) */
+.dark {
+  --vp-c-brand-1: #7291f7 !important;
+  --vp-c-brand-2: #5E83FF !important;
+  --vp-c-brand-3: #7291f7 !important;
+  
+  --vp-button-brand-bg: #7291f7 !important;
+  --vp-button-brand-hover-bg: #7291f7 !important;
+  --vp-button-brand-active-bg: #7291f7 !important;
+}

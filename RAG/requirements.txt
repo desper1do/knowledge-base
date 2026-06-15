@@ -1,0 +1,15 @@
+# Основные зависимости
+gigachat
+qdrant-client
+sentence-transformers
+python-frontmatter
+langchain-text-splitters
+pandas
+
+# Веб-серверы
+fastapi
+uvicorn
+
+# Для webhook сервера
+flask
+requests
