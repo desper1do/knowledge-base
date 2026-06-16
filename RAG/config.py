@@ -12,10 +12,8 @@ NORMALIZE_EMBEDDINGS = True
 # Поиск
 DEFAULT_TOP_K = 5
 
-# Директории с контентом
-ORGANIZATORS_DIR = DATA_DIR / "organizators"
-PARTNERS_DIR = DATA_DIR / "partners"
-STUDENTS_DIR = DATA_DIR / "students"
+# Директория с контентом (все .md файлы отсюда попадают в RAG)
+CONTENT_DIR = DATA_DIR / "docs"
 
 # GigaChat
 GIGACHAT_CREDENTIALS = os.getenv("GIGACHAT_CREDENTIALS")

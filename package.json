@@ -1,12 +1,10 @@
 {
-  "name": "pro-competencies-kb",
+  "name": "knowledge-base",
   "version": "1.0.0",
   "scripts": {
-    "dev:all": "concurrently \"npm run dev:students\" \"npm run dev:partners\"",
-    "dev:students": "vitepress dev students --port 5173",
-    "dev:partners": "vitepress dev partners --port 5174",
-    "build:students": "vitepress build students",
-    "build:partners": "vitepress build partners"
+    "dev": "vitepress dev docs --port 5173",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs"
   },
   "devDependencies": {
     "@types/node": "^25.2.3",

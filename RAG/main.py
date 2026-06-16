@@ -134,7 +134,7 @@ def search(query, client, embed_model):
 
 
 def main():
-    print("=== RAG для студентов УрФУ ===\n")
+    print("=== Knowledge Base RAG ===\n")
     
     # 1. Загрузка данных
     print("[INFO] Загрузка markdown файлов...")
